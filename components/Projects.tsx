@@ -41,6 +41,37 @@ export default function Projects() {
         "Authentication & roles",
       ],
     },
+
+{
+  title: "Web Intelligent Crawler",
+  desc: "An AI-powered research assistant that searches the web, extracts and processes relevant content, and generates structured research reports using local Large Language Models.",
+  tech: "Python • Django • DRF • Next.js • React • Ollama • BeautifulSoup • SQLite",
+  image: "/projects/web-crawler.png",
+  github: "https://github.com/FatemehNazariii/web-intelligent-crawler",
+  highlights: [
+    "Intelligent web search and automatic crawling",
+    "HTML content extraction and text preprocessing",
+    "AI-powered research report generation using Ollama",
+    "User authentication and research history management",
+  ],
+},
+
+{
+  title: "Cloudora - Cloud File Manager",
+  desc: "A modern cloud-based file management application that allows users to securely upload, organize, manage, and share files through a responsive interface.",
+  tech: "Next.js • React • TypeScript • Supabase • PostgreSQL • Tailwind CSS",
+  image: "/projects/cloudora.png",
+  github: "https://github.com/FatemehNazariii/Cloudora",
+  highlights: [
+    "Secure user authentication",
+    "Cloud file upload and storage management",
+    "File and folder organization",
+    "Search, download, and file sharing",
+    "Responsive user interface",
+  ],
+},
+
+
   ];
 
   return (
@@ -52,9 +83,13 @@ export default function Projects() {
             Selected Projects
           </h2>
 
-          <p className="text-gray-400 mt-3 max-w-2xl">
-            Backend-focused systems built with Django and modern web technologies.
-          </p>
+         
+<p className="text-gray-400 mt-3 max-w-2xl">
+  A collection of projects where I turn ideas into working software,
+  explore new technologies, and put my Python development skills
+  into practice.
+</p>
+
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">

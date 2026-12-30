@@ -33,7 +33,7 @@ export default function Contact() {
               href="mailto:nazariii0888@gmail.com"
               className="text-white mt-1 inline-block hover:text-indigo-300 transition"
             >
-              nazariii0888@gmail.com
+              Melina.Nzr888@gmail.com
             </a>
           </div>
 

@@ -26,7 +26,7 @@ const education = [
   {
     degree: "B.Sc. Computer Software Engineering",
     school: "Elm-o-Farhang University",
-    period: "2024 – Present",
+    period: "2024 – 2026",
     description:
       "Focused on backend development, software engineering and modern web technologies.",
   },

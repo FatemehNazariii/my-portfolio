@@ -1,3 +1,4 @@
+
 "use client";
 
 import Reveal from "./Reveal";
@@ -6,18 +7,18 @@ export default function About() {
   const cards = [
     {
       label: "Focus",
-      title: "Backend Development",
-      desc: "Building scalable APIs, secure authentication systems and reliable server-side architectures.",
+      title: "Python Development",
+      desc: "Developing practical solutions with Python, focusing on clean code, problem-solving and efficient software development.",
     },
     {
-      label: "Stack",
+      label: "Education",
+      title: "Software Engineering Graduate",
+      desc: "Currently preparing for Master's studies in Artificial Intelligence and expanding my knowledge of intelligent systems and modern technologies.",
+    },
+    {
+      label: "Technologies",
       title: "Python • Django • DRF • React • Next.js • PostgreSQL",
-      desc: "Technologies I use to build clean, maintainable and production-ready web applications.",
-    },
-    {
-      label: "Goal",
-      title: "Solving real-world problems with modern web technologies",
-      desc: "I enjoy turning ideas into useful products with simple, efficient and well-structured solutions.",
+      desc: "Technologies I work with to build maintainable applications and explore different areas of software development.",
     },
   ];
 
@@ -26,11 +27,9 @@ export default function About() {
       id="about"
       className="relative overflow-hidden bg-[#070b14] px-6 py-28 text-white"
     >
-      {/* Background glow */}
       <div className="absolute left-1/2 top-0 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-indigo-500/10 blur-[120px]" />
       <div className="absolute bottom-10 right-20 h-52 w-52 rounded-full bg-purple-500/10 blur-[100px]" />
 
-      {/* Small stars */}
       <div className="pointer-events-none absolute inset-0">
         {[
           "left-[8%] top-[22%]",
@@ -52,7 +51,6 @@ export default function About() {
       </div>
 
       <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-start gap-14 lg:grid-cols-[1fr_1.05fr]">
-        {/* Left content */}
         <Reveal>
           <div>
             <span className="mb-4 inline-flex rounded-full border border-indigo-400/20 bg-indigo-400/10 px-4 py-1.5 text-sm font-medium text-indigo-200">
@@ -60,37 +58,41 @@ export default function About() {
             </span>
 
             <h2 className="mb-6 text-4xl font-bold tracking-tight text-white md:text-5xl">
-              Backend-focused developer
+              Python Developer
             </h2>
 
             <p className="max-w-xl text-lg leading-9 text-slate-400">
-              I am a backend developer focused on building scalable, secure and
-              maintainable web applications. I enjoy designing clean APIs,
-              structuring databases and creating reliable systems using Django,
-              React and Next.js.
+              I am a Software Engineering graduate and Python Developer
+              passionate about writing clean, efficient code and solving
+              real-world problems. I enjoy building practical applications,
+              exploring backend technologies and continuously improving
+              my programming skills.
             </p>
 
             <p className="mt-6 max-w-xl text-lg leading-9 text-slate-500">
-              I prefer simple, readable and practical solutions over unnecessary
-              complexity.
+              Currently, I am preparing for my Master's studies in
+              Artificial Intelligence, while exploring the intersection
+              of software development and intelligent systems.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-3">
-              {["Clean APIs", "Database Design", "Authentication", "Scalable Systems"].map(
-                (item) => (
-                  <span
-                    key={item}
-                    className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-slate-300"
-                  >
-                    {item}
-                  </span>
-                )
-              )}
+              {[
+                "Python",
+                "Problem Solving",
+                "Clean Code",
+                "Artificial Intelligence",
+              ].map((item) => (
+                <span
+                  key={item}
+                  className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-sm text-slate-300"
+                >
+                  {item}
+                </span>
+              ))}
             </div>
           </div>
         </Reveal>
 
-        {/* Right cards */}
         <div className="space-y-6">
           {cards.map((card, index) => (
             <Reveal key={card.label} delay={index * 0.12}>
